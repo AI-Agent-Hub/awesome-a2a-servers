@@ -23,3 +23,5 @@ Sample agent which can convert currency using tools. Showcases multi-turn intera
 [**Python A2A**](https://github.com/themanojdesai/python-a2a)
 Python A2A is a powerful, easy-to-use library for implementing Google's [Agent-to-Agent (A2A) protocol](https://google.github.io/A2A/). It enables seamless communication between AI agents, creating interoperable agent ecosystems that can collaborate to solve complex problems.
 
+[**TxGuard**](https://github.com/idioma/txguard)
+Pre-sign transaction, EIP-712 signature, and token honeypot security firewall for Web3 AI agents across 12 EVM chains and Solana. Implements A2A JSON-RPC 2.0 (POST https://txguard.aiutino-sfida.workers.dev/a2a, Agent Card at /.well-known/agent-card.json) with x402 v0.1 payment extension, plus MCP Streamable HTTP.
